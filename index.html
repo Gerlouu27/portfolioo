@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="A professional web portfolio showcasing fast, scalable web applications and high-performance deployment.">
+    <title>Earl Lou's Portfolio | Web Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css1.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">Earl Lou Germanelo's Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Background</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="home" class="hero hidden">
+        <div class="hero-content">
+            <img src="images/profile.jpg" alt="Profile Photo" class="profile-pic">
+            <h1 class="glitch-text"></h1>
+            <p class="subtitle">I'm a Information Technology student at Central Philippine University.</p>
+            <p class="description">I specialize in responsive design and high-performance deployment. Designing digital
+                experiences that WOW.</p>
+            <div class="hero-actions">
+                <a href="#resume" class="btn primary-btn">View My Background</a>
+                <a href="https://www.linkedin.com/in/earl-lou-germanelo-a74122407/" target="_blank"
+                    class="btn secondary-btn">LinkedIn</a>
+                <a href="https://github.com/Gerlouu27" target="_blank" class="btn secondary-btn">GitHub</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="hidden">
+        <h2>Featured Projects</h2>
+        <div class="projects">
+            <div class="card interactive-card">
+                <div class="card-content">
+                    <h3>LoCo Finder</h3>
+                    <div class="tags">
+                        <span class="tag">Flutter</span>
+                        <span class="tag">Dart</span>
+                    </div>
+                    <p class="card-desc">A cross-platform mobile application that helps users discover nearby coffee
+                        shops, view menus, and read reviews.</p>
+                    <a href="#" class="link hover-underline">View Details <span>&rarr;</span></a>
+                </div>
+            </div>
+
+            <div class="card interactive-card">
+                <div class="card-content">
+                    <h3>Personal Website</h3>
+                    <div class="tags">
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">JS</span>
+                    </div>
+                    <p class="card-desc">Built a responsive, modern web portfolio deployed online to showcase my
+                        professional skills.</p>
+                    <a href="#" class="link hover-underline">Live Demo <span>&rarr;</span></a>
+                </div>
+            </div>
+
+            <div class="card interactive-card">
+                <div class="card-content">
+                    <h3>GitHub Projects</h3>
+                    <div class="tags">
+                        <span class="tag">Git</span>
+                        <span class="tag">Open Source</span>
+                    </div>
+                    <p class="card-desc">Various open-source contributions and personal repositories showcasing my
+                        coding journey.</p>
+                    <a href="https://github.com/Gerlouu27" target="_blank" class="link hover-underline">Visit GitHub
+                        <span>&rarr;</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESUME & EDUCATION -->
+    <section id="resume" class="hidden">
+        <h2>Background & Skills</h2>
+
+        <div class="resume-grid">
+            <div class="skills-section">
+                <h3>Skills</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">HTML/CSS</span>
+                    <span class="skill-tag">Git and GitHub</span>
+                    <span class="skill-tag">Flutter</span>
+                    <span class="skill-tag">Editor</span>
+                </div>
+            </div>
+
+            <div class="experience-section">
+                <h3>Education & Experience</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h4>Central Philippine University</h4>
+                        <p class="timeline-date">Education</p>
+                        <p>Studying Information Technology. Passionate about exploring how digital tools can solve
+                            real-world problems.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h4>Freelance Web Developer</h4>
+                        <p class="timeline-date">2024 - Present</p>
+                        <p>Built responsive, high-performance websites for small businesses using modern frontend
+                            frameworks.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h4>Content Creator</h4>
+                        <p class="timeline-date">Experience</p>
+                        <p>Creating engaging digital content and sharing insights on technology, development, and
+                            design.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="hidden">
+        <div class="contact-container glass-panel">
+            <h2>Let's Connect</h2>
+            <p>Have a project in mind or want to hire me? Send me a message!</p>
+            <form onsubmit="handleSubmit(event)" class="contact-form">
+                <div class="input-group">
+                    <input type="text" id="name" required placeholder="Your Name">
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" required placeholder="Your Email">
+                </div>
+                <div class="input-group">
+                    <textarea id="message" required placeholder="Your Message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn primary-btn submit-btn">
+                    <span>Send Message</span>
+                    <div class="loader"></div>
+                </button>
+            </form>
+            <div id="msg" class="form-message"></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 Earl Lou Germanelo</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
